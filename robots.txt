@@ -1,0 +1,26 @@
+# robots.txt for https://flowersmart.ae
+
+User-agent: *
+Disallow: /payment-policy
+Disallow: /term-condition
+Disallow: /privacy-policy
+Disallow: /return-policy
+Disallow: /carts
+Disallow: /checkout
+Disallow: /userdashboard
+Disallow: /profile
+Disallow: /orders
+Disallow: /wishlist
+Disallow: /address
+Disallow: /add-address
+Disallow: /register
+Disallow: /login
+Disallow: /forgot-password
+
+
+# Allow everything else
+Allow: /
+
+# Sitemap (optional but recommended if you have one)
+# Sitemap: https://flowersmart.ae/sitemap.xml
+
